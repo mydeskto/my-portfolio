@@ -28,7 +28,7 @@ const Hero = () => {
           transition={{ delay: 0.5 }}
         >
           <img
-            src="public/profile.avif?height=48&width=48"
+            src="https://i.postimg.cc/nhMxP6wd/profile.avif?height=48&width=48"
             alt="Profile"
             width={64}
             height={64}
@@ -55,7 +55,7 @@ const Hero = () => {
           transition={{ delay: 0.7 }}
         >
           <img
-            src="public/profile.avif?height=48&width=48"
+            src="https://i.postimg.cc/nhMxP6wd/profile.avif?height=48&width=48"
             alt="Profile"
             width={48}
             height={48}
@@ -84,7 +84,7 @@ const Hero = () => {
           <div className="flex -space-x-2">
             <div className="w-8 h-8 rounded-full overflow-hidden border-2 border-white">
               <img
-                src="public/profile.avif?height=48&width=48"
+                src="https://i.postimg.cc/nhMxP6wd/profile.avif?height=48&width=48"
                 alt="Profile"
                 width={32}
                 height={32}
@@ -93,7 +93,7 @@ const Hero = () => {
             </div>
             <div className="w-8 h-8 rounded-full overflow-hidden border-2 border-white">
               <img
-                src="public/profile.avif?height=48&width=48"
+                src="https://i.postimg.cc/nhMxP6wd/profile.avif?height=48&width=48"
                 alt="Profile"
                 width={32}
                 height={32}
@@ -121,7 +121,7 @@ const Hero = () => {
           transition={{ delay: 1.1 }}
         >
           <img
-            src="public/profile.avif?height=48&width=48"
+            src="https://i.postimg.cc/nhMxP6wd/profile.avif?height=48&width=48"
             alt="Profile"
             width={56}
             height={56}
@@ -139,7 +139,7 @@ const Hero = () => {
             transition={{ delay: 0.2, duration: 0.8, type: "spring", stiffness: 100 }}
           >
             <img
-              src="public/profile.avif?height=48&width=48"
+              src="https://i.postimg.cc/nhMxP6wd/profile.avif?height=48&width=48"
               alt="Shahzad ALi"
               width={128}
               height={128}

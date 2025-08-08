@@ -37,7 +37,7 @@ const About = () => {
                 }}
               >
                 <motion.img
-                  src="public/profile.avif?height=400&width=320"
+                  src="https://i.postimg.cc/nhMxP6wd/profile.avif?height=400&width=320"
                   alt="Shahzad Ali"
                   width={320}
                   height={400}
