@@ -3,7 +3,6 @@
 
 import { Check, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import IndustryProjects from './industry-projects'
 
 const Portfolio = () => {
   const projects = [
