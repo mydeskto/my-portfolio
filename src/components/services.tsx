@@ -1,6 +1,6 @@
 "use client"
 
-import { Monitor, Smartphone, Palette, PenTool, ArrowRight } from 'lucide-react'
+import { Monitor, Smartphone,  ArrowRight } from 'lucide-react'
 import { cn } from "@/lib/utils"
 import { motion } from "motion/react"
 

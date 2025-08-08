@@ -1,7 +1,6 @@
 "use client"
 
 import { Building2, ArrowUpRight } from "lucide-react"
-import { Link } from "react-router-dom"
 
 const IndustryProjects = () => {
   const industrialProjects = [
